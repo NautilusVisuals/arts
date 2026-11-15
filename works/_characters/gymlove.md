@@ -1,7 +1,7 @@
 ---
 title: Gym love
 description: .
-price: 90
+price:
 category: Available for all.
 images: 
     - /assets/img/available/gymlove.jpg
