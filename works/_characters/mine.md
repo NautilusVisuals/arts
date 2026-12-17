@@ -6,5 +6,5 @@ category: Available for all.
 images:
     - /assets/img/available/mine1.jpg
     - /assets/img/available/mine2.jpg
-order: 68
+order: 70
 ---
