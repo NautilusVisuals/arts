@@ -1,7 +1,7 @@
 ---
 title: Hold it
 description: .
-price: 90
+price:
 category: NSFW
 images:
     - /assets/img/available/holdit.jpg
