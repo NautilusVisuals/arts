@@ -1,7 +1,7 @@
 ---
 title: Touch me
 description: .
-price: 95
+price:
 category: NSFW
 images:
     - /assets/img/available/touchme.jpg
