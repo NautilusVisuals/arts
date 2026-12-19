@@ -1,7 +1,7 @@
 ---
 title: Keep it down
 description: .
-price: 95
+price:
 category: NSFW
 images:
     - /assets/img/available/keepitdown.jpg
