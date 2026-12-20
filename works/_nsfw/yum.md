@@ -4,6 +4,6 @@ description: .
 price: 90
 category: Available for all.
 images: 
-    - /assets/img/available/yume.jpg
+    - /assets/img/available/yum.jpg
 order: 97
 ---
