@@ -1,7 +1,7 @@
 ---
 title: Phone trend
 description: .
-price: 90
+price: 75
 category: Available for all.
 images: 
     - /assets/img/available/phonetrend.jpg

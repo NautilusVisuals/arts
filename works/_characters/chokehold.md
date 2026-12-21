@@ -1,7 +1,7 @@
 ---
 title: Chokehold
 description: .
-price: 90
+price: 75
 category: Available for all.
 images:
     - /assets/img/available/chokehold.jpg

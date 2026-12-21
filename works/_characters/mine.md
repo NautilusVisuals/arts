@@ -1,7 +1,7 @@
 ---
 title: Mine 2 Images
 description: .
-price: 120
+price: 100
 category: Available for all.
 images:
     - /assets/img/available/mine1.jpg
