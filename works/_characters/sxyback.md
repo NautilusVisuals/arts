@@ -1,7 +1,7 @@
 ---
 title: Sxy back
 description: .
-price: 90
+price: 65
 category: Available for all.
 images: 
     - /assets/img/available/sxyback.jpg

@@ -1,7 +1,7 @@
 ---
 title: Cross
 description: .
-price: 75
+price: 65
 category: Available for all.
 images: 
     - /assets/img/available/motocross.jpg

@@ -1,7 +1,7 @@
 ---
 title: Biker
 description: .
-price: 75
+price: 65
 category: Available for all.
 images: 
     - /assets/img/available/biker20.jpg
