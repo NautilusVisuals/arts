@@ -1,7 +1,7 @@
 ---
 title: Three
 description: .
-price: 65
+price:
 category: Available for all.
 images: 
     - /assets/img/available/makeitthree.jpg
