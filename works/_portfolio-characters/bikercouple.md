@@ -1,7 +1,7 @@
 ---
 title: Biker couple
 description: .
-price: 
+price:
 category: Available for all.
 images: 
     - /assets/img/available/bikercouple.jpg
