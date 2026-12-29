@@ -1,9 +1,9 @@
 ---
 title: Phone trend
 description: .
-price:
+price: 75
 category: Available for all.
 images: 
-    - /assets/img/portfolio/phonetrend.jpg
+    - /assets/img/available/phonetrend.jpg
 order: 73
 ---
