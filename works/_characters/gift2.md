@@ -1,7 +1,7 @@
 ---
 title: Gift
 description: .
-price: 90
+price:
 category: Available for all.
 images: 
     - /assets/img/available/gift2.jpg
